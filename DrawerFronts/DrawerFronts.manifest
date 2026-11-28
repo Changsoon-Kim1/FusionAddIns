@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "e1c7a9b2-5d34-4f08-b6a1-3c8d0f2e9a57",
+  "author": "",
+  "description": {
+    "": "스케치에서 사각형 프로파일을 선택해 N개의 서랍 앞판 사각형을 틈(offset)을 두고 생성"
+  },
+  "version": "1.2.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "b4a8d3f6-2e91-4c57-8a0d-6f3c9e1b7a24",
+  "author": "",
+  "description": {
+    "": "다리 바디 1개를 가로/세로 중간 평면으로 차례로 미러링해 4개 세트 생성"
+  },
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

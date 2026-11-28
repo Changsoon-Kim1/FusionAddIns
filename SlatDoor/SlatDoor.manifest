@@ -6,7 +6,7 @@
   "description": {
     "": "세로 간살(살대)을 W x H x D, 개수, 간격으로 입력받아 개별 솔리드 바디로 생성"
   },
-  "version": "1.0.0",
+  "version": "1.2.0",
   "runOnStartup": true,
   "supportedOS": "windows|mac",
   "editEnabled": true
