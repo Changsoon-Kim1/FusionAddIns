@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "7c3e5a2e-4f1b-4d7a-9b8e-2a6f1c9d5e31",
+  "author": "",
+  "description": {
+    "": "세로 간살(살대)을 W x H x D, 개수, 간격으로 입력받아 개별 솔리드 바디로 생성"
+  },
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
